@@ -1,0 +1,579 @@
+{
+       "columns": 0,
+       "grid": {
+              "height": 1,
+              "orientation": "orthogonal",
+              "width": 1
+       },
+       "margin": 0,
+       "name": "tiles",
+       "spacing": 0,
+       "tilecount": 20,
+       "tiledversion": "1.11.2",
+       "tileheight": 45,
+       "tiles": [
+              {
+                     "id": 0,
+                     "image": "map_tiles\/wtr.gif",
+                     "imageheight": 45,
+                     "imagewidth": 45,
+                     "properties": [
+                            {
+                                   "name": "Collision",
+                                   "type": "bool",
+                                   "value": true
+                            },
+                            {
+                                   "name": "Portal",
+                                   "type": "string",
+                                   "value": ""
+                            },
+                            {
+                                   "name": "Possible Encounters",
+                                   "type": "string",
+                                   "value": ""
+                            },
+                            {
+                                   "name": "Target Coords",
+                                   "type": "string",
+                                   "value": "0, 0"
+                            }
+                     ]
+              },
+              {
+                     "id": 1,
+                     "image": "map_tiles\/city.png",
+                     "imageheight": 45,
+                     "imagewidth": 45,
+                     "properties": [
+                            {
+                                   "name": "Collision",
+                                   "type": "bool",
+                                   "value": false
+                            },
+                            {
+                                   "name": "Portal",
+                                   "type": "string",
+                                   "value": "trestin_village"
+                            },
+                            {
+                                   "name": "Possible Encounters",
+                                   "type": "string",
+                                   "value": ""
+                            },
+                            {
+                                   "name": "Target Coords",
+                                   "type": "string",
+                                   "value": "-11, 1"
+                            }
+                     ]
+              },
+              {
+                     "id": 2,
+                     "image": "map_tiles\/forg.gif",
+                     "imageheight": 45,
+                     "imagewidth": 45,
+                     "properties": [
+                            {
+                                   "name": "Collision",
+                                   "type": "bool",
+                                   "value": false
+                            },
+                            {
+                                   "name": "Portal",
+                                   "type": "string",
+                                   "value": ""
+                            },
+                            {
+                                   "name": "Possible Encounters",
+                                   "type": "string",
+                                   "value": "plains_lupe,forest_bearog"
+                            },
+                            {
+                                   "name": "Target Coords",
+                                   "type": "string",
+                                   "value": "0, 0"
+                            }
+                     ]
+              },
+              {
+                     "id": 3,
+                     "image": "map_tiles\/grs.gif",
+                     "imageheight": 45,
+                     "imagewidth": 45,
+                     "properties": [
+                            {
+                                   "name": "Collision",
+                                   "type": "bool",
+                                   "value": false
+                            },
+                            {
+                                   "name": "Portal",
+                                   "type": "string",
+                                   "value": ""
+                            },
+                            {
+                                   "name": "Possible Encounters",
+                                   "type": "string",
+                                   "value": "plains_lupe"
+                            },
+                            {
+                                   "name": "Target Coords",
+                                   "type": "string",
+                                   "value": "0, 0"
+                            }
+                     ]
+              },
+              {
+                     "id": 4,
+                     "image": "map_tiles\/grs_cave.gif",
+                     "imageheight": 45,
+                     "imagewidth": 45,
+                     "properties": [
+                            {
+                                   "name": "Collision",
+                                   "type": "bool",
+                                   "value": false
+                            },
+                            {
+                                   "name": "Portal",
+                                   "type": "string",
+                                   "value": "dark_cave"
+                            },
+                            {
+                                   "name": "Possible Encounters",
+                                   "type": "string",
+                                   "value": ""
+                            },
+                            {
+                                   "name": "Target Coords",
+                                   "type": "string",
+                                   "value": "-20, 23"
+                            }
+                     ]
+              },
+              {
+                     "id": 5,
+                     "image": "map_tiles\/grs_exit.gif",
+                     "imageheight": 45,
+                     "imagewidth": 45,
+                     "properties": [
+                            {
+                                   "name": "Collision",
+                                   "type": "bool",
+                                   "value": false
+                            },
+                            {
+                                   "name": "Portal",
+                                   "type": "string",
+                                   "value": "northern_meridell"
+                            },
+                            {
+                                   "name": "Possible Encounters",
+                                   "type": "string",
+                                   "value": ""
+                            },
+                            {
+                                   "name": "Target Coords",
+                                   "type": "string",
+                                   "value": "0, 0"
+                            }
+                     ]
+              },
+              {
+                     "id": 6,
+                     "image": "map_tiles\/hills.png",
+                     "imageheight": 45,
+                     "imagewidth": 45,
+                     "properties": [
+                            {
+                                   "name": "Collision",
+                                   "type": "bool",
+                                   "value": false
+                            },
+                            {
+                                   "name": "Portal",
+                                   "type": "string",
+                                   "value": ""
+                            },
+                            {
+                                   "name": "Possible Encounters",
+                                   "type": "string",
+                                   "value": "plains_lupe,plains_aisha"
+                            },
+                            {
+                                   "name": "Target Coords",
+                                   "type": "string",
+                                   "value": "0, 0"
+                            }
+                     ]
+              },
+              {
+                     "id": 7,
+                     "image": "map_tiles\/mountains.png",
+                     "imageheight": 45,
+                     "imagewidth": 45,
+                     "properties": [
+                            {
+                                   "name": "Collision",
+                                   "type": "bool",
+                                   "value": true
+                            },
+                            {
+                                   "name": "Portal",
+                                   "type": "string",
+                                   "value": ""
+                            },
+                            {
+                                   "name": "Possible Encounters",
+                                   "type": "string",
+                                   "value": ""
+                            },
+                            {
+                                   "name": "Target Coords",
+                                   "type": "string",
+                                   "value": "0, 0"
+                            }
+                     ]
+              },
+              {
+                     "id": 8,
+                     "image": "map_tiles\/wtr_e.gif",
+                     "imageheight": 45,
+                     "imagewidth": 45,
+                     "properties": [
+                            {
+                                   "name": "Collision",
+                                   "type": "bool",
+                                   "value": true
+                            },
+                            {
+                                   "name": "Portal",
+                                   "type": "string",
+                                   "value": ""
+                            },
+                            {
+                                   "name": "Possible Encounters",
+                                   "type": "string",
+                                   "value": ""
+                            },
+                            {
+                                   "name": "Target Coords",
+                                   "type": "string",
+                                   "value": "0, 0"
+                            }
+                     ]
+              },
+              {
+                     "id": 9,
+                     "image": "map_tiles\/wtr_esw.gif",
+                     "imageheight": 45,
+                     "imagewidth": 45,
+                     "properties": [
+                            {
+                                   "name": "Collision",
+                                   "type": "bool",
+                                   "value": true
+                            },
+                            {
+                                   "name": "Portal",
+                                   "type": "string",
+                                   "value": ""
+                            },
+                            {
+                                   "name": "Possible Encounters",
+                                   "type": "string",
+                                   "value": ""
+                            },
+                            {
+                                   "name": "Target Coords",
+                                   "type": "string",
+                                   "value": "0, 0"
+                            }
+                     ]
+              },
+              {
+                     "id": 10,
+                     "image": "map_tiles\/wtr_n.gif",
+                     "imageheight": 45,
+                     "imagewidth": 45,
+                     "properties": [
+                            {
+                                   "name": "Collision",
+                                   "type": "bool",
+                                   "value": true
+                            },
+                            {
+                                   "name": "Portal",
+                                   "type": "string",
+                                   "value": ""
+                            },
+                            {
+                                   "name": "Possible Encounters",
+                                   "type": "string",
+                                   "value": ""
+                            },
+                            {
+                                   "name": "Target Coords",
+                                   "type": "string",
+                                   "value": "0, 0"
+                            }
+                     ]
+              },
+              {
+                     "id": 11,
+                     "image": "map_tiles\/wtr_ne.gif",
+                     "imageheight": 45,
+                     "imagewidth": 45,
+                     "properties": [
+                            {
+                                   "name": "Collision",
+                                   "type": "bool",
+                                   "value": true
+                            },
+                            {
+                                   "name": "Portal",
+                                   "type": "string",
+                                   "value": ""
+                            },
+                            {
+                                   "name": "Possible Encounters",
+                                   "type": "string",
+                                   "value": ""
+                            },
+                            {
+                                   "name": "Target Coords",
+                                   "type": "string",
+                                   "value": "0, 0"
+                            }
+                     ]
+              },
+              {
+                     "id": 12,
+                     "image": "map_tiles\/wtr_nse.gif",
+                     "imageheight": 45,
+                     "imagewidth": 45,
+                     "properties": [
+                            {
+                                   "name": "Collision",
+                                   "type": "bool",
+                                   "value": true
+                            },
+                            {
+                                   "name": "Portal",
+                                   "type": "string",
+                                   "value": ""
+                            },
+                            {
+                                   "name": "Possible Encounters",
+                                   "type": "string",
+                                   "value": ""
+                            },
+                            {
+                                   "name": "Target Coords",
+                                   "type": "string",
+                                   "value": "0, 0"
+                            }
+                     ]
+              },
+              {
+                     "id": 13,
+                     "image": "map_tiles\/wtr_nw.gif",
+                     "imageheight": 45,
+                     "imagewidth": 45,
+                     "properties": [
+                            {
+                                   "name": "Collision",
+                                   "type": "bool",
+                                   "value": true
+                            },
+                            {
+                                   "name": "Portal",
+                                   "type": "string",
+                                   "value": ""
+                            },
+                            {
+                                   "name": "Possible Encounters",
+                                   "type": "string",
+                                   "value": ""
+                            },
+                            {
+                                   "name": "Target Coords",
+                                   "type": "string",
+                                   "value": "0, 0"
+                            }
+                     ]
+              },
+              {
+                     "id": 14,
+                     "image": "map_tiles\/wtr_s.gif",
+                     "imageheight": 45,
+                     "imagewidth": 45,
+                     "properties": [
+                            {
+                                   "name": "Collision",
+                                   "type": "bool",
+                                   "value": true
+                            },
+                            {
+                                   "name": "Portal",
+                                   "type": "string",
+                                   "value": ""
+                            },
+                            {
+                                   "name": "Possible Encounters",
+                                   "type": "string",
+                                   "value": ""
+                            },
+                            {
+                                   "name": "Target Coords",
+                                   "type": "string",
+                                   "value": "0, 0"
+                            }
+                     ]
+              },
+              {
+                     "id": 15,
+                     "image": "map_tiles\/wtr_se.gif",
+                     "imageheight": 45,
+                     "imagewidth": 45,
+                     "properties": [
+                            {
+                                   "name": "Collision",
+                                   "type": "bool",
+                                   "value": true
+                            },
+                            {
+                                   "name": "Portal",
+                                   "type": "string",
+                                   "value": ""
+                            },
+                            {
+                                   "name": "Possible Encounters",
+                                   "type": "string",
+                                   "value": ""
+                            },
+                            {
+                                   "name": "Target Coords",
+                                   "type": "string",
+                                   "value": "0, 0"
+                            }
+                     ]
+              },
+              {
+                     "id": 16,
+                     "image": "map_tiles\/wtr_sw.gif",
+                     "imageheight": 45,
+                     "imagewidth": 45,
+                     "properties": [
+                            {
+                                   "name": "Collision",
+                                   "type": "bool",
+                                   "value": true
+                            },
+                            {
+                                   "name": "Portal",
+                                   "type": "string",
+                                   "value": ""
+                            },
+                            {
+                                   "name": "Possible Encounters",
+                                   "type": "string",
+                                   "value": ""
+                            },
+                            {
+                                   "name": "Target Coords",
+                                   "type": "string",
+                                   "value": "0, 0"
+                            }
+                     ]
+              },
+              {
+                     "id": 17,
+                     "image": "map_tiles\/wtr_swn.gif",
+                     "imageheight": 45,
+                     "imagewidth": 45,
+                     "properties": [
+                            {
+                                   "name": "Collision",
+                                   "type": "bool",
+                                   "value": true
+                            },
+                            {
+                                   "name": "Portal",
+                                   "type": "string",
+                                   "value": ""
+                            },
+                            {
+                                   "name": "Possible Encounters",
+                                   "type": "string",
+                                   "value": ""
+                            },
+                            {
+                                   "name": "Target Coords",
+                                   "type": "string",
+                                   "value": "0, 0"
+                            }
+                     ]
+              },
+              {
+                     "id": 18,
+                     "image": "map_tiles\/wtr_w.gif",
+                     "imageheight": 45,
+                     "imagewidth": 45,
+                     "properties": [
+                            {
+                                   "name": "Collision",
+                                   "type": "bool",
+                                   "value": true
+                            },
+                            {
+                                   "name": "Portal",
+                                   "type": "string",
+                                   "value": ""
+                            },
+                            {
+                                   "name": "Possible Encounters",
+                                   "type": "string",
+                                   "value": ""
+                            },
+                            {
+                                   "name": "Target Coords",
+                                   "type": "string",
+                                   "value": "0, 0"
+                            }
+                     ]
+              },
+              {
+                     "id": 19,
+                     "image": "map_tiles\/wtr_wne.gif",
+                     "imageheight": 45,
+                     "imagewidth": 45,
+                     "properties": [
+                            {
+                                   "name": "Collision",
+                                   "type": "bool",
+                                   "value": true
+                            },
+                            {
+                                   "name": "Portal",
+                                   "type": "string",
+                                   "value": ""
+                            },
+                            {
+                                   "name": "Possible Encounters",
+                                   "type": "string",
+                                   "value": ""
+                            },
+                            {
+                                   "name": "Target Coords",
+                                   "type": "string",
+                                   "value": "0, 0"
+                            }
+                     ]
+              }
+       ],
+       "tilewidth": 45,
+       "type": "tileset",
+       "version": "1.10"
+}
