@@ -1,0 +1,1 @@
+# Gitignore no longer needed to hide API secret key because proxy server handles that.
